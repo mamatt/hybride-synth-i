@@ -1,0 +1,25 @@
+* Sim 4 — Bande passante de la voie audio (.ac) a env max.
+*   OTA linearisee : gm0 = 19.2*IABC = 19.2*99.6e-6 = 1.912e-3 S (IABC a env max).
+*   Pole interne OTA (open-loop bandwidth datasheet) = 2 MHz, Rout(out) = 100 k.
+*   Cc = 1/(2*pi*Rout*fp) = 1/(2*pi*1e5*2e6) = 0.8 pF.
+*   Voie : Vsig -> Cin(10u) -> inp ; inp -> Rb 1M -> GND ; inm -> Rb2 1M -> GND.
+*   int -> Rout(100k) -> out ; Cc int->GND ; out -> Rl 510 -> GND ; out -> Cout(10u) -> vcaout -> Rnext 100k -> GND.
+*   Gain attendu : gm*Rl ~ 0.98 (0 dB), HP par Cin+Rb ~ 16 Hz, LP par pole OTA ~ 2 MHz.
+Vsig sig 0 DC 0 AC 0.05
+Cin  sig inp 10u
+Rb   inp 0   1Meg
+Rb2  inm 0   1Meg
+Bota 0 int I = {1.912e-3*(V(inp)-V(inm))}
+Cc   int 0   0.8p
+Rout int out 100k
+Rl   out 0   510
+Cout out vcaout 10u
+Rnext vcaout 0 100k
+.ac dec 10 1 10Meg
+.control
+set filetype=ascii
+run
+wrdata sim4_bw.csv v(out) v(vcaout)
+quit
+.endc
+.end

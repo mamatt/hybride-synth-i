@@ -1,0 +1,181 @@
+ERC report (2026-12-03T15:21:08, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(170.18 mm, 112.19 mm): Symbol R5 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(170.18 mm, 110.49 mm): Fil Vertical, longueur 1.70 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(170.18 mm, 119.81 mm): Fil Vertical, longueur 4.65 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(111.76 mm, 60.96 mm): Symbol C32 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(123.19 mm, 70.86 mm): Symbol R31 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(124.46 mm, 70.86 mm): Fil Horizontal, longueur 1.27 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(130.81 mm, 49.53 mm): Fil Vertical, longueur 21.33 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(130.81 mm, 70.86 mm): Symbol Q16 Pin B [B, Entrée, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(138.43 mm, 65.78 mm): Fil Horizontal, longueur 1.27 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(138.43 mm, 44.45 mm): Fil Vertical, longueur 21.33 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(138.43 mm, 76.20 mm): Fil Vertical, longueur 0.26 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(139.70 mm, 65.78 mm): Symbol C31 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(146.05 mm, 70.86 mm): Fil Vertical, longueur 5.34 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(146.05 mm, 63.50 mm): Fil Vertical, longueur 7.36 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(146.05 mm, 70.86 mm): Symbol Q17 Pin B [B, Entrée, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(148.59 mm, 66.04 mm): Fil, longueur 1.296 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(153.67 mm, 62.23 mm): Fil Vertical, longueur 3.55 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(153.67 mm, 76.20 mm): Fil Vertical, longueur 0.26 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(29.69 mm, 73.66 mm): Fil Horizontal, longueur 0.31 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(29.69 mm, 73.66 mm): Fil Vertical, longueur 2.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(29.69 mm, 76.20 mm): Fil Horizontal, longueur 17.30 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.00 mm, 73.66 mm): Symbol G3 Pin 1 [Power input, Ligne]
+[lib_symbol_issues]: La librairie de symboles 'Synth_Modules' n'a pas été trouvée à '/home/lecorre-m/Local/perso/synth/kicad/libs/synth.kicad_sym'
+    ; warning
+    @(57.15 mm, 78.74 mm): Symbole J1 [OLED_SSD1306]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(89.14 mm, 83.82 mm): Fil Horizontal, longueur 15.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(89.14 mm, 83.82 mm): Fil Vertical, longueur 57.15 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(89.14 mm, 140.97 mm): Fil Horizontal, longueur 17.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(104.14 mm, 80.01 mm): Fil Horizontal, longueur 9.80 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(94.34 mm, 81.28 mm): Fil Vertical, longueur 1.27 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(94.34 mm, 81.28 mm): Fil Horizontal, longueur 27.03 mm
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Synth_Modules'
+    ; warning
+    @(132.08 mm, 144.78 mm): Symbole U3 [GY-PCM5102]
+[lib_symbol_issues]: La librairie de symboles 'Synth_Modules' n'a pas été trouvée à '/home/lecorre-m/Local/perso/synth/kicad/libs/synth.kicad_sym'
+    ; warning
+    @(132.08 mm, 144.78 mm): Symbole U3 [GY-PCM5102]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(152.41 mm, 76.20 mm): Fil Horizontal, longueur 2.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(147.32 mm, 76.20 mm): Fil Horizontal, longueur 5.09 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(152.41 mm, 76.20 mm): Fil Vertical, longueur 2.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(152.41 mm, 78.74 mm): Symbol #FLG1 Pin 1 [Power output, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(154.95 mm, 73.66 mm): Symbol #PWR5 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(154.95 mm, 76.20 mm): Fil Vertical, longueur 2.54 mm
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Synth_Modules'
+    ; warning
+    @(214.63 mm, 54.61 mm): Symbole P1 [R_Potentiometer_MountingPin]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Synth_Modules'
+    ; warning
+    @(214.63 mm, 77.47 mm): Symbole P2 [R_Potentiometer_MountingPin]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Synth_Modules'
+    ; warning
+    @(214.63 mm, 100.33 mm): Symbole P3 [R_Potentiometer_MountingPin]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Synth_Modules'
+    ; warning
+    @(214.63 mm, 123.19 mm): Symbole P4 [R_Potentiometer_MountingPin]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(119.38 mm, 40.64 mm): Symbol GND17 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(113.03 mm, 50.80 mm): Fil Horizontal, longueur 4.44 mm
+[unconnected_wire_endpoint]: Extrémité de fil non connectée
+    ; warning
+    @(107.95 mm, 43.18 mm): Fil Vertical, longueur 2.54 mm
+[unconnected_wire_endpoint]: Extrémité de fil non connectée
+    ; warning
+    @(107.95 mm, 58.42 mm): Fil Vertical, longueur 2.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(118.11 mm, 50.80 mm): Fil Horizontal, longueur 26.97 mm
+[unconnected_wire_endpoint]: Extrémité de fil non connectée
+    ; warning
+    @(118.11 mm, 50.80 mm): Fil Horizontal, longueur 26.97 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(145.08 mm, 53.34 mm): Fil Vertical, longueur 1.27 mm
+[unconnected_wire_endpoint]: Extrémité de fil non connectée
+    ; warning
+    @(145.08 mm, 53.34 mm): Fil Vertical, longueur 1.27 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(145.08 mm, 54.61 mm): Symbol GND15 Pin 1 [Power input, Ligne]
+
+***** Sheet /Alimentation/
+
+***** Sheet /Contrôles & UI/
+
+***** Sheet /Entrée audio + VTC/
+
+***** Sheet /VCF Moog Ladder/
+
+***** Sheet /VCA discret/
+
+***** Sheet /Sortie/
+[no_connect_connected]: A pin with a "no connection" flag is connected
+    ; warning
+    @(100.33 mm, 45.72 mm): Symbol R33 Pin 2 [Passive, Ligne]
+    @(102.87 mm, 48.26 mm): Non Connexion
+[no_connect_connected]: A pin with a "no connection" flag is connected
+    ; warning
+    @(102.87 mm, 53.34 mm): Non Connexion
+
+ ** ERC messages: 52  Errors 0  Warnings 52
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

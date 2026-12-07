@@ -1,0 +1,39 @@
+* Sim 2 — VCA complet : driver NE5532+PNP (sim1) + OTA LM13700 comportementale + RL
+*   IABC = ENV/33k ; gm = 19.2*IABC ; gain = gm*RL ; RL = 510 ohm
+*   Gain attendu : 0 dB a ENV=3.3 V, silencieux a ENV=0 V
+* Audio : tone 100 Hz 50 mVpk, couple AC (Cin=10u).
+* Enveloppe : paliers 0 / 1.1 / 2.2 / 3.3 V, 20 ms chacun (apres 10 ms de settling).
+Vpp  vcc 0 DC 5
+Vnn  vee 0 DC -5
+.model mmbt3906 pnp (is=1.4e-14 bf=250 vaf=100 cje=4e-12 mje=0.333 cjc=2e-12 mjc=0.333 tr=20n tf=0.53n xti=3 kf=2e-16 af=1.5 nf=1.1)
+* --- op-amp U4-B : V+ a la masse, V- = node n, sortie = base PNP ---
+* NE5532 : gain 1e6, pole GBW ~5 MHz (Ro + Cf), Ro 10k
+Bop int 0 V = {1e6*(V(p) - V(n))}
+Ro  o   int 10k
+Cf  o   int 3.2n
+Cc  o   n   47p
+Rii p 0 1Meg
+* --- driver ---
+* paliers : 0..30ms = 0 V ; 30..50ms = 1.1 V ; 50..70ms = 2.2 V ; 70..90ms = 3.3 V
+Venv env 0 PWL (0,0 30m,0 30m,1.1 50m,1.1 50m,2.2 70m,2.2 70m,3.3 90m,3.3)
+Rin env n 33k
+Q21 iabc o e21 mmbt3906
+R2 e21 n 220
+* --- broche IABC tenue a -3.6 V ---
+Vpin iabc 0 DC -3.6
+* --- OTA LM13700 (comportementale) ---
+Bsig sig 0 V = {0.05*sin(628.3185*time)}
+Cin  sig inp 10u
+Rb   inp 0   1Meg
+Rb2  inm 0   1Meg
+Bout 0 out I = {19.2*i(vpin)*(V(inp) - V(inm))}
+Rrl  out 0   510
+.tran 5u 90m
+.control
+set filetype=ascii
+set maxorder 5
+run
+wrdata sim2_gain.csv time v(out) v(inp) i(vpin)
+quit
+.endc
+.end

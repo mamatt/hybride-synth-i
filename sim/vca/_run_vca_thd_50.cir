@@ -1,0 +1,13 @@
+* vca thd amp=50mV
+.param I_env=1m
+.include "vca.cir"
+X1 sig vout vca_cell
+Bsig sig 0 V = 0.05*sin(2*pi*1000*time)
+.tran 2.6u 0.1 0 2.6u
+.control
+set filetype=ascii
+run
+wrdata vca_thd_50.csv time v(x1.c1)
+quit
+.endc
+.end

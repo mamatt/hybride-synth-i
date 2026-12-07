@@ -1,0 +1,17 @@
+* ac response cut=1000 k=1.0
+.param sampling_rate=48000
+.param cutoff_hz=1000
+.param resonance_k=1.0
+.param cutoff_end_hz={cutoff_hz}
+.param duration_s=1
+.include "moog_ladder_core_3904.cir"
+VAC audio_in 0 DC 0 AC 1
+.ac dec 30 20 20000
+.control
+set out_path="ac_k1.0.csv"
+set filetype=ascii
+run
+wrdata $out_path v(out)
+quit
+.endc
+.end

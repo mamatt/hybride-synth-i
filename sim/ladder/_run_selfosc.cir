@@ -1,0 +1,27 @@
+* transient cut=1000 k=4.3 f=1570 amp=1.0
+.param sampling_rate=96000
+.param sim_oversample=8
+.param cutoff_hz=1000
+.param resonance_k=4.3
+.param input_amp=1.0
+.param freq_hz=1570
+.param settle_time=0.5
+.param record_time=0.3
+.param total_time={settle_time + record_time}
+.param gate_at=0.5
+.param cutoff_end_hz={cutoff_hz}
+.param duration_s=1
+.include "moog_ladder_core_3904.cir"
+BinL audio_in 0 V = input_amp * sin(2*pi_val*freq_hz*time) * ternary_fcn(time < gate_at, 1, ternary_fcn(time < gate_at+1e-6, 1-(time-gate_at)/1e-6, 0))
+.tran {Ts/sim_oversample} {total_time} 0 {Ts/sim_oversample}
+.control
+set out_path="selfosc.csv"
+set filetype=ascii
+set wr_singlescale
+run
+linearize v(out)
+setplot tran1
+wrdata $out_path v(out)
+quit
+.endc
+.end

@@ -1,0 +1,290 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "73501540-8972-4ee0-9a2f-f08b81d5ec44")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 120 150)
+		(size 55 52)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.0006)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0e9afda6-8549-46d5-8951-b652b32174ae")
+		(property "Sheetname" "Sortie"
+			(at 122.54 148.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sch/06_out.kicad_sch"
+			(at 122.54 203.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "synth"
+				(path "/73501540-8972-4ee0-9a2f-f08b81d5ec44"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20 95)
+		(size 90 48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.0006)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "497a2b75-a0a9-4139-9202-909e6a60cc96")
+		(property "Sheetname" "Entrée audio + VTC"
+			(at 22.54 93.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sch/03_aint.kicad_sch"
+			(at 22.54 144.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "synth"
+				(path "/73501540-8972-4ee0-9a2f-f08b81d5ec44"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120 95)
+		(size 90 55)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.0006)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "76659b9c-b2d0-4e28-84d8-d3e5e2d3040e")
+		(property "Sheetname" "VCF Moog Ladder"
+			(at 122.54 93.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sch/04_ladder.kicad_sch"
+			(at 122.54 151.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "synth"
+				(path "/73501540-8972-4ee0-9a2f-f08b81d5ec44"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20 150)
+		(size 90 52)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.0006)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b4abc892-f942-47b1-82f3-a84b76b500bc")
+		(property "Sheetname" "VCA discret"
+			(at 22.54 148.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sch/05_vca.kicad_sch"
+			(at 22.54 203.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "synth"
+				(path "/73501540-8972-4ee0-9a2f-f08b81d5ec44"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120 40)
+		(size 90 48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.0006)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e114e6ef-85f8-417d-99d4-779b726dcda7")
+		(property "Sheetname" "Contrôles & UI"
+			(at 122.54 38.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sch/02_ctrlui.kicad_sch"
+			(at 122.54 89.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "synth"
+				(path "/73501540-8972-4ee0-9a2f-f08b81d5ec44"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20 40)
+		(size 90 48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.0006)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f4888f48-4872-41d3-affe-503b57f1e77e")
+		(property "Sheetname" "Alimentation"
+			(at 22.54 38.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sch/01_power.kicad_sch"
+			(at 22.54 89.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "synth"
+				(path "/73501540-8972-4ee0-9a2f-f08b81d5ec44"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,158 @@
+ERC report (2026-12-04T18:03:54, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(70.00 mm, 96.19 mm): Symbol R25 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(70.00 mm, 103.81 mm): Fil Vertical, longueur 13.73 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(70.00 mm, 117.54 mm): Fil Horizontal, longueur 22.38 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(88.57 mm, 112.46 mm): Symbol #PWR42 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(92.38 mm, 112.46 mm): Fil Horizontal, longueur 3.81 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(92.38 mm, 119.54 mm): Symbol R26 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(92.38 mm, 119.54 mm): Fil Vertical, longueur 2.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(92.38 mm, 127.16 mm): Fil Vertical, longueur 1.27 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(92.38 mm, 128.43 mm): Fil Horizontal, longueur 22.86 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(107.62 mm, 115.00 mm): Fil Vertical, longueur 8.35 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(107.62 mm, 115.00 mm): Symbol U4 Pin 7 [Sortie, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(107.62 mm, 123.35 mm): Symbol Q21 Pin B [B, Entrée, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(115.24 mm, 118.27 mm): Fil Vertical, longueur 32.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(126.19 mm, 87.46 mm): Symbol C29 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(133.81 mm, 87.46 mm): Fil Horizontal, longueur 8.57 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(138.00 mm, 87.46 mm): Fil Vertical, longueur 7.79 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(138.00 mm, 95.25 mm): Symbol R28 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(138.00 mm, 102.87 mm): Fil Vertical, longueur 3.81 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(138.00 mm, 106.68 mm): Symbol #PWR43 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(140.00 mm, 127.46 mm): Fil Vertical, longueur 5.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(140.00 mm, 132.54 mm): Fil Vertical, longueur 3.81 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(140.00 mm, 132.54 mm): Fil Horizontal, longueur 2.38 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(140.00 mm, 136.35 mm): Symbol #PWR48 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(142.38 mm, 92.54 mm): Fil Vertical, longueur 3.81 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(142.38 mm, 96.35 mm): Symbol #PWR44 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(142.38 mm, 127.46 mm): Fil Horizontal, longueur 2.38 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(147.46 mm, 97.38 mm): Symbol #PWR46 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(147.46 mm, 97.38 mm): Symbol U5 Pin 6 [V-, Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(147.46 mm, 112.62 mm): Symbol #PWR47 Pin 1 [Power input, Ligne]
+[lib_symbol_mismatch]: Le symbole 'LM13700' ne correspond pas à la copie en librairie 'Amplifier_Operational'
+    ; warning
+    @(150.00 mm, 90.00 mm): Symbole U5 [LM13700]
+[lib_symbol_mismatch]: Le symbole 'LM13700' ne correspond pas à la copie en librairie 'Amplifier_Operational'
+    ; warning
+    @(150.00 mm, 105.00 mm): Symbole U5 [LM13700]
+[lib_symbol_mismatch]: Le symbole 'LM13700' ne correspond pas à la copie en librairie 'Amplifier_Operational'
+    ; warning
+    @(150.00 mm, 130.00 mm): Symbole U5 [LM13700]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(157.62 mm, 87.46 mm): Symbol U5 Pin 1 [Entrée, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(157.62 mm, 90.00 mm): Fil Horizontal, longueur 7.38 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(157.62 mm, 130.00 mm): Symbol U5 Pin 12 [Sortie, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(165.00 mm, 90.00 mm): Fil Horizontal, longueur 3.19 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(165.00 mm, 90.00 mm): Fil Vertical, longueur 3.81 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(165.00 mm, 93.81 mm): Symbol R27 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(165.00 mm, 101.43 mm): Fil Vertical, longueur 3.81 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(165.00 mm, 105.24 mm): Symbol #PWR45 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(168.19 mm, 90.00 mm): Symbol C30 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(177.38 mm, 90.00 mm): Symbol U5 Pin 7 [Entrée, Ligne]
+[lib_symbol_mismatch]: Le symbole 'LM13700' ne correspond pas à la copie en librairie 'Amplifier_Operational'
+    ; warning
+    @(185.00 mm, 90.00 mm): Symbole U5 [LM13700]
+[lib_symbol_mismatch]: Le symbole 'LM13700' ne correspond pas à la copie en librairie 'Amplifier_Operational'
+    ; warning
+    @(185.00 mm, 110.00 mm): Symbole U5 [LM13700]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(187.54 mm, 107.46 mm): Symbol U5 Pin 9 [Sortie, Ligne]
+
+***** Sheet /Alimentation/
+
+***** Sheet /Contrôles & UI/
+
+***** Sheet /Entrée audio + VTC/
+
+***** Sheet /VCF Moog Ladder/
+
+***** Sheet /VCA discret/
+
+***** Sheet /Sortie/
+
+ ** ERC messages: 45  Errors 0  Warnings 45
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

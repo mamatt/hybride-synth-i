@@ -1,0 +1,26 @@
+* VCA inline, queue rampee de 0 a 1mA, tone 1kHz 100mV
+V+ vpp 0 DC 5
+V- vnn 0 DC -5
+.model mmbt3904 npn (is=1.4e-14 bf=250 vaf=100 cje=4e-12 mje=0.333 cjc=2e-12 mjc=0.333 tr=20n tf=0.53n xti=3 kf=2e-16 af=1.5 nf=1.1)
+Q1 c1 binp ecom mmbt3904
+Q2 c2 binm ecom mmbt3904
+Rc1 vpp c1 2.2k
+Rc2 vpp c2 2.2k
+R1 binp 0 10k
+Cin sig b1s 10u
+Rsig b1s binp 100
+Rb2 binm 0 10k
+Cout c1 vout 10u
+Rload vout 0 10k
+.param pi_val=3.141592653589793
+Bsig sig 0 V = 0.1*sin(2*pi_val*1000*time)
+* queue rampee de 0 a 1mA (tau 0.2ms)
+BIe ecom vnn I = {1m*(1-exp(-time/0.2m))}
+.tran 2.6u 0.05 0 2.6u
+.control
+set filetype=ascii
+run
+wrdata _ramp.csv time v(c1) v(ecom)
+quit
+.endc
+.end

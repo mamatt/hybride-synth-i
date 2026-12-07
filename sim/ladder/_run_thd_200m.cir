@@ -1,0 +1,27 @@
+* transient cut=1000 k=0.0 f=200 amp=0.2
+.param sampling_rate=96000
+.param sim_oversample=8
+.param cutoff_hz=1000
+.param resonance_k=0.0
+.param input_amp=0.2
+.param freq_hz=200
+.param settle_time=0.05
+.param record_time=0.02
+.param total_time={settle_time + record_time}
+.param gate_at=0
+.param cutoff_end_hz={cutoff_hz}
+.param duration_s=1
+.include "moog_ladder_core_3904.cir"
+BinL audio_in 0 V = input_amp * sin(2*pi_val*freq_hz*time)
+.tran {Ts/sim_oversample} {total_time} 0 {Ts/sim_oversample}
+.control
+set out_path="thd_200m.csv"
+set filetype=ascii
+set wr_singlescale
+run
+linearize v(out)
+setplot tran1
+wrdata $out_path v(out)
+quit
+.endc
+.end

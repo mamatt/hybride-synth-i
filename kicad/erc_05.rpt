@@ -1,0 +1,117 @@
+ERC report (2026-12-03T14:14:14, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(170.18 mm, 112.19 mm): Symbol R5 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(170.18 mm, 110.49 mm): Fil Vertical, longueur 1.70 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(170.18 mm, 119.81 mm): Fil Vertical, longueur 4.65 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(121.92 mm, 35.56 mm): Fil Vertical, longueur 2.80 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(121.92 mm, 38.36 mm): Symbol R32 Pin 1 [Passive, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(121.92 mm, 45.98 mm): Symbol GND13 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(29.69 mm, 73.66 mm): Fil Horizontal, longueur 0.31 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(29.69 mm, 73.66 mm): Fil Vertical, longueur 2.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(29.69 mm, 76.20 mm): Fil Horizontal, longueur 17.30 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.00 mm, 73.66 mm): Symbol G3 Pin 1 [Power input, Ligne]
+[lib_symbol_issues]: La librairie de symboles 'Synth_Modules' n'a pas été trouvée à '/home/lecorre-m/Local/perso/synth/kicad/libs/synth.kicad_sym'
+    ; warning
+    @(57.15 mm, 78.74 mm): Symbole J1 [OLED_SSD1306]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(89.14 mm, 83.82 mm): Fil Horizontal, longueur 15.00 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(89.14 mm, 83.82 mm): Fil Vertical, longueur 57.15 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(89.14 mm, 140.97 mm): Fil Horizontal, longueur 17.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(104.14 mm, 80.01 mm): Fil Horizontal, longueur 9.80 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(94.34 mm, 81.28 mm): Fil Vertical, longueur 1.27 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(94.34 mm, 81.28 mm): Fil Horizontal, longueur 27.03 mm
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Synth_Modules'
+    ; warning
+    @(132.08 mm, 144.78 mm): Symbole U3 [GY-PCM5102]
+[lib_symbol_issues]: La librairie de symboles 'Synth_Modules' n'a pas été trouvée à '/home/lecorre-m/Local/perso/synth/kicad/libs/synth.kicad_sym'
+    ; warning
+    @(132.08 mm, 144.78 mm): Symbole U3 [GY-PCM5102]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(152.41 mm, 76.20 mm): Fil Horizontal, longueur 2.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(147.32 mm, 76.20 mm): Fil Horizontal, longueur 5.09 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(152.41 mm, 76.20 mm): Fil Vertical, longueur 2.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(152.41 mm, 78.74 mm): Symbol #FLG1 Pin 1 [Power output, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(154.95 mm, 73.66 mm): Symbol #PWR5 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(154.95 mm, 76.20 mm): Fil Vertical, longueur 2.54 mm
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Synth_Modules'
+    ; warning
+    @(214.63 mm, 54.61 mm): Symbole P1 [R_Potentiometer_MountingPin]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Synth_Modules'
+    ; warning
+    @(214.63 mm, 77.47 mm): Symbole P2 [R_Potentiometer_MountingPin]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Synth_Modules'
+    ; warning
+    @(214.63 mm, 100.33 mm): Symbole P3 [R_Potentiometer_MountingPin]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Synth_Modules'
+    ; warning
+    @(214.63 mm, 123.19 mm): Symbole P4 [R_Potentiometer_MountingPin]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(117.47 mm, 50.80 mm): Symbol GND10 Pin 1 [Power input, Ligne]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(113.03 mm, 50.80 mm): Fil Horizontal, longueur 4.44 mm
+
+***** Sheet /Alimentation/
+
+***** Sheet /Contrôles & UI/
+
+***** Sheet /Entrée audio + VTC/
+
+***** Sheet /VCF Moog Ladder/
+
+***** Sheet /VCA discret/
+
+***** Sheet /Sortie/
+
+ ** ERC messages: 31  Errors 0  Warnings 31
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

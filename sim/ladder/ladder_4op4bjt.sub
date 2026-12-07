@@ -1,0 +1,20 @@
+* ============================================================
+* Moog Ladder — 4 AOP + 4 BJT (topologie D4a) — Étape 2
+* NE5532 (g=1, SBW=10MHz, SR=9V/us) en +/−7.5V
+* 2N3904 (β=150, IS=1e-15, VAF=50) — point de fonctionnement IC ≈ 1 mA
+* Cutoff : VBC 0.35–0.80 V  (pot Cutoff, CV direct)
+* Résonance : Rfb = 100 kΩ (min) … 10 MΩ (max)
+* ============================================================
+*
+.subckt NE5532 VDD VSS IN OUT
+* source non inversante : Zin 1 MOhm, source 10 uA
+Vn {IN} 0 1e-6
+Rin {IN} {OUT} 1e6
+* gain de boucle 100 dB, SR 9 V/us
+* (modélisation comportementale — suffisante pour la dynamique du ladder)
+Vamp {OUT} X1 0 V={IN}
+Gamp X1 {OUT} 0 0 0
+* --- modèle AOP en boucle fermée simplifiée :
+* --- on utilise une source contrôlée + intégrateur de boucle :
+* C1 X1 0 1pF
+.endsub

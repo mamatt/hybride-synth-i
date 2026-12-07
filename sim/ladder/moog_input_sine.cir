@@ -1,0 +1,36 @@
+Moog Ladder Filter — Continuous Sine
+* SPDX-License-Identifier: MIT
+* Copyright (c) 2026 Hiroyuki OYAMA
+* Used by: nonlinear_cutoff_shift
+
+.param sampling_rate=48000
+.param sim_oversample=8
+.param cutoff_hz=1000
+.param resonance_k=2.0
+.param input_amp=0.001
+.param freq_hz=1000
+.param settle_time=0.05
+.param record_time=0.02
+.param total_time={settle_time + record_time}
+
+.param cutoff_end_hz={cutoff_hz}
+.param duration_s=1
+.include "ladder_filter_core.cir"
+
+* --- Input: continuous sine wave ---
+BinL  audio_in 0 V = input_amp * sin(2*pi_val*freq_hz*time)
+
+.tran {Ts/sim_oversample} {total_time} 0 {Ts/sim_oversample}
+
+.control
+  set out_path="output.csv"
+  set filetype=ascii
+  set wr_singlescale
+  run
+  linearize v(out)
+  setplot tran1
+  wrdata $out_path v(out)
+  quit
+.endc
+
+.end

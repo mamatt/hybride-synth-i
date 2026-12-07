@@ -1,0 +1,30 @@
+ERC report (2026-12-04T13:38:06, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /Alimentation/
+
+***** Sheet /Contrôles & UI/
+
+***** Sheet /Entrée audio + VTC/
+
+***** Sheet /VCF Moog Ladder/
+
+***** Sheet /VCA discret/
+
+***** Sheet /Sortie/
+[missing_input_pin]: Le symbole U4 a des broches d'entrée dans les unités [ B ] qui ne sont pas placées
+    ; warning
+    @(149.86 mm, 106.68 mm): Symbole U4 [NE5532]
+[missing_unit]: Le symbole U4 a des unités non placées [ B ]
+    ; warning
+    @(149.86 mm, 106.68 mm): Symbole U4 [NE5532]
+
+ ** ERC messages: 2  Errors 0  Warnings 2
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

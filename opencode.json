@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "kicad": {
+        "type": "local",
+        "command": ["node", "./KiCAD-MCP-Server/dist/index.js"],
+	"environment": {
+		"KICAD_PYTHON": "/home/lecorre-m/Local/Applications/bin/kicad-python",
+    		"LOG_LEVEL": "info"
+
+	}
+      }
+    }
+  }
+}
+

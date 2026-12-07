@@ -1,0 +1,15 @@
+# --- Dépendances / environnements (régénérables) ---
+.venvs/
+**/node_modules/
+
+# --- Artifacts Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# --- Dumps bruts SPICE (régénérables depuis les .cir) ---
+sim/**/*.csv
+
+# --- Sauvegardes/backup KiCad (fichiers .bak, auto-générés) ---
+kicad/.history/

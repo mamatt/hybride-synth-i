@@ -1,0 +1,17 @@
+.param sampling_rate=48000
+.param sim_oversample=8
+.param cutoff_hz=1000
+.param resonance_k=0
+.param cutoff_end_hz={cutoff_hz}
+.param duration_s=1
+.include "moog_ladder_core.cir"
+BinL audio_in 0 V = 1.0*sin(2*pi_val*100*time)
+.tran {Ts/sim_oversample} 0.02 0 {Ts/sim_oversample}
+.control
+set filetype=ascii
+set out_path="diag.csv"
+run
+wrdata $out_path time v(audio_in) v(out) v(s1_l) v(s1_r) v(s4_l) v(s4_r)
+quit
+.endc
+.end

@@ -1,0 +1,18 @@
+* Point DC du core generic (ideal) — reference
+.param sampling_rate=48000
+.param cutoff_hz=1000
+.param cutoff_end_hz={cutoff_hz}
+.param duration_s=1
+.param resonance_k=0
+.param Ts={1/sampling_rate}
+.include "moog_ladder_core.cir"
+VAC audio_in 0 DC 0
+.tran 100u 0.002 0 100u
+.control
+set filetype=ascii
+set out_path="dcgen.csv"
+run
+wrdata $out_path time v(s4_l) v(s4_r) v(s3_l) v(s3_r) v(s2_l) v(s2_r) v(s1_l) v(s1_r) v(b_s4) v(b_s3) v(b_s2) v(b_s1) v(b_s5) v(tail) v(out)
+quit
+.endc
+.end

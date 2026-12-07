@@ -1,0 +1,27 @@
+* Sim 1 — Driver d'enveloppe : NE5532 (U4-B, entree inversee) + PNP MMBT3906
+*   Node n = masse virtuelle : IABC = ENV / Rin (0..100 uA), offset nul
+*   Broche IABC tenue a -3.6 V (V- + 2Vbe). Mesure = i(vpin)
+*   NB : ordre des broches SPICE = C B E (collecteur, base, emetteur)
+Vpp  vcc 0 DC 5
+Vnn  vee 0 DC -5
+.model mmbt3906 pnp (is=1.4e-14 bf=250 vaf=100 cje=4e-12 mje=0.333 cjc=2e-12 mjc=0.333 tr=20n tf=0.53n xti=3 kf=2e-16 af=1.5 nf=1.1)
+* --- op-amp U4-B : V+ a la masse, V- = node n, sortie = base PNP ---
+Bop o 0 V = {1e5*(V(p) - V(n))}
+Rii p 0 1Meg
+* --- driver ---
+Venv env 0 DC 0
+Rin env n 33k
+Q21 iabc o e21 mmbt3906
+R2 e21 n 220
+* --- broche IABC tenue a -3.6 V ---
+Vpin iabc 0 DC -3.6
+.dc Venv 0 3.3 0.01
+.control
+set filetype=ascii
+set maxorder 5
+set reltol 1e-6
+run
+wrdata sim1_driver.csv v(env) i(vpin) v(iabc) v(o)
+quit
+.endc
+.end

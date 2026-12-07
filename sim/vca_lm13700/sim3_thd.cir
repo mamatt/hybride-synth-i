@@ -1,0 +1,34 @@
+* Sim 3 — THD du VCA a 1 kHz, enveloppe max (ENV=3.3 V, IABC~100 uA, gain~0 dB)
+*   La voie audio est purement lineaire (OTA comportementale) : THD attendu ~0.
+*   Audio : 1 kHz 50 mVpk. Enveloppe : 3.3 V constant (apres settling).
+Vpp  vcc 0 DC 5
+Vnn  vee 0 DC -5
+.model mmbt3906 pnp (is=1.4e-14 bf=250 vaf=100 cje=4e-12 mje=0.333 cjc=2e-12 mjc=0.333 tr=20n tf=0.53n xti=3 kf=2e-16 af=1.5 nf=1.1)
+* --- driver (env = 3.3 V constant) ---
+Bop int 0 V = {1e6*(V(p) - V(n))}
+Ro  o   int 10k
+Cf  o   int 3.2n
+Cc  o   n   47p
+Rii p 0 1Meg
+Venv env 0 DC 3.3
+Rin env n 33k
+Q21 iabc o e21 mmbt3906
+R2 e21 n 220
+Vpin iabc 0 DC -3.6
+* --- OTA LM13700 (comportementale) ---
+Bsig sig 0 V = {0.05*sin(6283.185*time)}
+Cin  sig inp 10u
+Rb   inp 0   1Meg
+Rb2  inm 0   1Meg
+Bout 0 out I = {19.2*i(vpin)*(V(inp) - V(inm))}
+Rrl  out 0   510
+* 20 ms = 20 cycles de 1 kHz, N=2000 pts -> df=50 Hz, fond. en bin 20
+.tran 10u 20m
+.control
+set filetype=ascii
+set maxorder 5
+run
+wrdata sim3_thd.csv time v(out)
+quit
+.endc
+.end

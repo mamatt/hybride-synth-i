@@ -1,0 +1,13 @@
+* vca ac gain ienv=500ua
+.param I_env=500u
+.include "vca.cir"
+X1 sig vout vca_cell
+Vsig sig 0 DC 0 AC 1
+.ac lin 1 1k 1k
+.control
+set filetype=ascii
+run
+wrdata vca_gain_500.csv v(vout)
+quit
+.endc
+.end

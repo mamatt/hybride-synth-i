@@ -1,0 +1,34 @@
+* VCA discret — paire differentielle MMBT3904, courant de queue = enveloppe.
+* Gain (sortie mono, petit signal) ~ I_env * (Rc||Rload) / (8*VT)
+*   -> LINEAIRE en I_env  =>  VCA.
+* Point de fonctionnement EQUILIBRE (convergence .tran fiable) :
+*   - les 2 bases biaisées au meme potentiel DC (vbias ~ 0.95 V), via diviseur.
+*   - ecom ~ 0.07 V, c1/c2 ~ 3.9 V a I_env=1mA, VBE ~ 0.69 V.
+*   - signal audio AC-couple sur binp ; binm a la masse AC (Cin2) mais meme bias DC.
+* NB: ce build ngspice (44.2) ne converge pas en .tran si la paire est
+*   desequilibree (une base a 0V, l'autre biaisee) -> garder la topologie equilibree.
+.model mmbt3904 npn (is=1.4e-14 bf=250 vaf=100 cje=4e-12 mje=0.333 cjc=2e-12 mjc=0.333 tr=20n tf=0.53n xti=3 kf=2e-16 af=1.5 nf=1.1)
+.subckt vca_cell sig vout
+V+ vpp 0 DC 5
+V- vnn 0 DC -5
+* --- Paire differentielle ---
+Q1 c1 binp ecom mmbt3904
+Q2 c2 binm ecom mmbt3904
+Rc1 vpp c1 2.2k
+Rc2 vpp c2 2.2k
+* --- Courant de queue = enveloppe (ecom -> -5V) ; I_env = parametre GLOBAL ---
+BIe ecom vnn I = {I_env}
+* --- Bias commun des bases (~0.95 V, diviseur depuis +5V) ---
+Rv1 vpp vbias 41k
+Rv2 vbias 0 10k
+* --- Base 1 : bias DC (Rb1) + signal AC-couple (Cin) + Rsig ---
+Rb1 binp vbias 100k
+Cin sig b1s 10u
+Rsig b1s binp 100
+* --- Base 2 : meme bias DC + masse AC ---
+Rb2 binm vbias 100k
+Cin2 binm 0 10u
+* --- Sortie mono (c1) + blocage DC ---
+Cout c1 vout 10u
+Rload vout 0 10k
+.ends
