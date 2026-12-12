@@ -432,7 +432,6 @@
 			)
 			(embedded_fonts no)
 		)
-		
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -804,8 +803,6 @@
 			(embedded_fonts no)
 		)
 	)
-	
-	
 	(wire
 		(pts
 			(xy 110.49 123.19) (xy 110.49 119.38)
@@ -836,14 +833,6 @@
 		)
 		(uuid "73f05786-cdd4-4877-8095-149ad9a653fd")
 	)
-	
-	
-	
-	
-	
-	
-	
-	
 	(global_label "AUDIO_L"
 		(shape bidirectional)
 		(at 92.71 97.79 90)
@@ -888,9 +877,6 @@
 			)
 		)
 	)
-	
-	
-	
 	(symbol
 		(lib_id "Device:R")
 		(at 110.49 115.57 0)
@@ -970,9 +956,6 @@
 			)
 		)
 	)
-	
-	
-	
 	(symbol
 		(lib_id "Power:GND")
 		(at 110.49 123.19 0)
@@ -1050,8 +1033,6 @@
 			)
 		)
 	)
-	
-	
 	(symbol
 		(lib_id "Device:C")
 		(at 92.71 101.6 0)
