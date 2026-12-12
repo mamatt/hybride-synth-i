@@ -5,7 +5,7 @@
 	(uuid "a4f5984c-bd26-495d-b73e-6af3f55b4959")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Amplifier_Operational:LM13700"
+		(symbol "Synth_Modules:LM13700"
 			(pin_names
 				(offset 0.127)
 			)
@@ -2227,7 +2227,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM13700")
+		(lib_id "Synth_Modules:LM13700")
 		(at 212.09 129.54 0)
 		(unit 2)
 		(body_style 1)
@@ -2430,7 +2430,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM13700")
+		(lib_id "Synth_Modules:LM13700")
 		(at 149.86 129.54 0)
 		(unit 1)
 		(body_style 1)
@@ -2705,7 +2705,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM13700")
+		(lib_id "Synth_Modules:LM13700")
 		(at 195.58 130.81 0)
 		(unit 4)
 		(body_style 1)
@@ -3156,7 +3156,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM13700")
+		(lib_id "Synth_Modules:LM13700")
 		(at 149.86 90.17 0)
 		(unit 3)
 		(body_style 1)
@@ -3277,7 +3277,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LM13700")
+		(lib_id "Synth_Modules:LM13700")
 		(at 203.2 90.17 0)
 		(unit 5)
 		(body_style 1)
