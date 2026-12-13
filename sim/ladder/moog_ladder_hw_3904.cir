@@ -1,0 +1,120 @@
+* Moog Ladder Filter — topologie hardware ±5V (feuille 04)
+* Core identique a moog_ladder_core_3904.cir (BDD SPICE validee), mais :
+*   - Bases d'entree Q29/Q30 : bias DC depuis Vref (Rvref_a 4,7k / Rvref_b 1,5k,
+*     vref ~2,42V sim = -2,58V hw) via 100k ; Vcb ~+0,4V (zone active).
+*     Injection AC separee (audio / feedback), pas de couplage croise.
+*   - Cutoff : source de courant active Q26 (NPN, Re26 3,9k vers -5V),
+*     base = reostat Rcut_hi 4,7k/1,2k (2,03V) - Rcut_lo 15k/1,1k (0,68V)
+*     + pot CUTOFF B50-10k. Plage : ~420 Hz .. ~3,35 kHz (pot 100..0 %).
+*   - Resonance : paire diff Q13/Q14 + attenuateur pot + tampon Q15 (suiveur).
+*   - Sortie : C 10uF de couplage sur chaque jambe.
+* Coordonnees : rail -5V hardware = 0V sim ; rail +5V = vcc (10V sim) ;
+*               GND hardware (0V) = 5V sim.
+*
+* Parametres requises (deklarer avant .include) :
+*   sampling_rate
+*   r_pot_cutoff   — portion du reostat cutoff utilisee (0..10k) [Ohm]
+*   r_pot_res      — position pot resonance, portion c13->wiper (0..10k) [Ohm]
+*                     (0 = resonance max, 10k = resonance min)
+
+.param C_val=68n
+.param c_fbout=1u
+.param VT=0.026
+.param pi_val=3.141592653589793
+.param Ts={1 / sampling_rate}
+
+.options method=trap maxord=2 abstol=1e-12 vntol=1e-9
+
+* --- Power ---
+VCC vcc 0 DC 10
+Vgndhw 5 0 DC 5
+
+* --- Bias ladder (+5V -> -5V) ---
+R4  vcc   b_s4 220
+R16 b_s4  b_s3 150
+R32 b_s3  b_s2 150
+R41 b_s2  b_s1 150
+R52 b_s1  b_s5 150
+R67 b_s5  0    200
+
+* --- Stage 4 (top, output): Q2/Q3 ---
+Q2  vcc   b_s4 s4_l  generic
+Q3  vcc   b_s4 s4_r  generic
+C3  s4_l  s4_r {C_val}
+
+* --- Stage 3: Q10/Q11 ---
+Q10 s4_l  b_s3 s3_l  generic
+Q11 s4_r  b_s3 s3_r  generic
+C7  s3_l  s3_r {C_val}
+
+* --- Stage 2: Q19/Q20 ---
+Q19 s3_l  b_s2 s2_l  generic
+Q20 s3_r  b_s2 s2_r  generic
+C11 s2_l  s2_r {C_val}
+
+* --- Stage 1 (bottom): Q23/Q24 ---
+Q23 s2_l  b_s1 s1_l  generic
+Q24 s2_r  b_s1 s1_r  generic
+C16 s1_l  s1_r {C_val}
+
+* --- Input diff pair: Q29/Q30 ---
+* Bias DC des bases : Vref (-2,03V hw) via 100k (le tail flotte, Vref est
+* AC masse via l'impedance de Thevenin du diviseur -> pas de couplage croise).
+Rvref_a vcc  vref 4.7k
+Rvref_b vref 0    1.5k
+RbL  vref  b_in_l 100k
+RbR  vref  b_in_r 100k
+Q29 s1_l  b_in_l tail generic
+Q30 s1_r  b_in_r tail generic
+
+* --- Cutoff : source de courant active Q26 (NPN, 3904) ---
+* I_tail = (v_cut - Vbe) / Re26 (Re26 3,9k).
+* Fenetre de bias : vref 2,42V sim force le tail < ~1,9V sim (Vcb > 0,3V,
+* zone active de la paire entree) ; cut_hi 2,03V sim borne le courant max.
+* Pot CUTOFF (B50-10k, 3 bornes) en pont entre CUT_LO (0,68V) et CUT_HI (2,03V) :
+*   pot 0 %   -> v_cut~2,03V sim -> I_tail~140uA -> fc~3,35 kHz
+*   pot 100 % -> v_cut~0,68V sim -> I_tail~13uA  -> fc~420 Hz
+* B50 (log) -> balayage exponentiel de la frequence.
+Rcut_hi_a vcc  cut_hi 4.7k
+Rcut_hi_b cut_hi 0    1.2k
+Rcut_lo_a vcc  cut_lo 15k
+Rcut_lo_b cut_lo 0    1.1k
+Rpot_c_a cut_hi v_cut {r_pot_cutoff}
+Rpot_c_b v_cut  cut_lo {10k - r_pot_cutoff}
+Q26    tail  v_cut e26  generic
+Re26   e26   0    3.9k
+
+* --- Entree : audio couple AC sur base Q29 ; R2 (feuille 03) -> GND hw = 5V sim ---
+R2     audio_in 5 10k
+Cin    audio_in b_in_l 1u
+
+* --- Feedback / resonance ---
+* Paire differentielle Q13/Q14 (bases s4_l/s4_r) + source de courant Q15 (tail).
+* CMRR eleve (tail = source de courant, pas resistif) -> c13 suit la sortie
+* DIFFERENTIELLE out = s4_r - s4_l (reponse 4 poles) : pic de resonance au cutoff.
+* c13 = +Ad*out/2 (en phase avec out, comme le core : Efb = +k*out).
+Q13    c13   s4_l  e13  generic
+Q14    c14   s4_r  e13  generic
+Rc13   c13   vcc  3.3k
+Rc14   c14   vcc  3.3k
+* Source de courant tail (Q15) : e13 -> -5V, I_tail ~ 0,5mA
+Rb15a  vcc   b15  10k
+Rb15b  b15   0    1.3k
+Q15    e13   b15  e15  generic
+Re15   e15   0    1k
+* Attenuateur : pot resonance (c13 couple AC -> pot_top, GND hw = P2.3, wiper = P2.2)
+Cc13   c13   pot_top 1u
+Rpot_r_a pot_top wiper {r_pot_res}
+Rpot_r_b wiper 5    {10k - r_pot_res}
+* Injection feedback sur base Q30 (= b_in_r)
+Cfbout wiper b_in_r {c_fbout}
+
+* --- Sortie : couplage AC 10uF par jambe ---
+CoutL  s4_l  out_l 10u
+CoutR  s4_r  out_r 10u
+Rout_l out_l 0 1Meg
+Rout_r out_r 0 1Meg
+E_out  out 0 value = {V(out_r) - V(out_l)}
+Rout   out   0 1Meg
+
+.model generic npn (is=1.4e-14 bf=250 vaf=100 cje=4e-12 mje=0.333 cjc=2e-12 mjc=0.333 tr=20n tf=0.53n xti=3 kf=2e-16 af=1.5 nf=1.1)

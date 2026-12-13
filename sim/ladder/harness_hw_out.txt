@@ -1,0 +1,40 @@
+=== 0. Point de fonctionnement DC (pots a mi-course) ===
+  b_s4   = +7.843 V sim = +2.843 V hw
+  b_s3   = +6.372 V sim = +1.372 V hw
+  b_s2   = +4.901 V sim = -0.099 V hw
+  b_s1   = +3.431 V sim = -1.569 V hw
+  b_s5   = +1.961 V sim = -3.039 V hw
+  tail   = +1.767 V sim = -3.233 V hw
+  s4_l   = +7.197 V sim = +2.197 V hw
+  s4_r   = +7.206 V sim = +2.206 V hw
+  s1_l   = +2.805 V sim = -2.195 V hw
+  e13    = +6.533 V sim = +1.533 V hw
+  c13    = +9.328 V sim = +4.328 V hw
+  wiper  = +5.040 V sim = +0.040 V hw
+  b15    = +1.148 V sim = -3.852 V hw
+  e15    = +0.461 V sim = -4.539 V hw
+  out_l  = -0.004 V sim = -5.004 V hw
+  out_r  = +0.005 V sim = -4.995 V hw
+  out    = +0.008 V sim = -4.992 V hw
+
+=== 1. Plage cutoff (reostat, resonance min) ===
+  pot=    0 ohm -> fc(-3dB) = 2953.4745846600504
+  pot=10000 ohm -> fc(-3dB) = 295.6493974065339
+
+=== 2. Plage resonance (cutoff au milieu, pot res min/mid/max) ===
+  pot=10000 ohm -> pic = -0.2 dB a 80 Hz
+  pot= 6000 ohm -> pic = +8.1 dB a 3696 Hz
+  pot=    0 ohm -> pic = -12.1 dB a 4309 Hz
+
+=== 3. THD (sinus 200 Hz, cutoff milieu, res min, k=0 equiv) ===
+  amp=   5.0 mV -> H1=4.864 mV  THD=0.0645 %
+  amp=  20.0 mV -> H1=19.417 mV  THD=0.6634 %
+  amp=  50.0 mV -> H1=47.831 mV  THD=4.6269 %
+  amp= 100.0 mV -> H1=85.263 mV  THD=18.6269 %
+  amp= 200.0 mV -> H1=106.397 mV  THD=29.6183 %
+  amp= 400.0 mV -> H1=111.742 mV  THD=31.9111 %
+
+=== 4. Auto-oscillation a resonance max (excite puis coupure) ===
+  auto-osc: f=3400.0 Hz, amp=18.8 mV (pk)
+
+=== DONE ladder HW ===
