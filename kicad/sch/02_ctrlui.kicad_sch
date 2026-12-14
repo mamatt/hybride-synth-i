@@ -2028,16 +2028,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 58.42) (xy 214.63 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "399b616b-f0dd-48b2-86e6-37f71647a563")
-	)
-	(wire
-		(pts
 			(xy 93.98 152.4) (xy 93.98 153.67)
 		)
 		(stroke
@@ -2108,16 +2098,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 50.8) (xy 214.63 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "777b72a4-db98-4585-8e38-9575b5c4f7d7")
-	)
-	(wire
-		(pts
 			(xy 218.44 100.33) (xy 220.98 100.33)
 		)
 		(stroke
@@ -2155,16 +2135,6 @@
 			(type default)
 		)
 		(uuid "968b306e-cea3-49ee-8830-3deff740e90f")
-	)
-	(wire
-		(pts
-			(xy 214.63 73.66) (xy 214.63 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9812c7c-4613-490e-83c5-ea81d3ae50e8")
 	)
 	(wire
 		(pts
@@ -3417,83 +3387,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Power:GND")
-		(at 214.63 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8c0ed2d1-e17c-478a-b049-5853537c96d8")
-		(property "Reference" "G8"
-			(at 214.63 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 214.62 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 214.63 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "62490fb1-0a20-4a4c-aa2d-6e377291dc64")
-		)
-		(instances
-			(project "synth"
-				(path "/73501540-8972-4ee0-9a2f-f08b81d5ec44/e114e6ef-85f8-417d-99d4-779b726dcda7"
-					(reference "G8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Seeed_Studio_XIAO_Series:XIAO-ESP32-S3-SMD")
 		(at 125.73 69.85 0)
 		(unit 1)
@@ -4035,83 +3928,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Power:+5V")
-		(at 214.63 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c76e6fea-3125-4800-9f07-14bdc3f7a51f")
-		(property "Reference" "#PWR3"
-			(at 214.63 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 214.62 45.974 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 214.63 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a094abfa-1658-4cc8-9ef7-d7cbd1704d69")
-		)
-		(instances
-			(project "synth"
-				(path "/73501540-8972-4ee0-9a2f-f08b81d5ec44/e114e6ef-85f8-417d-99d4-779b726dcda7"
-					(reference "#PWR3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Power:GND")
 		(at 93.98 153.67 0)
 		(unit 1)
@@ -4440,7 +4256,7 @@
 				)
 			)
 		)
-		(property "Value" "B50-100k"
+		(property "Value" "B50-10k"
 			(at 208.28 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4499,83 +4315,6 @@
 			(project "synth"
 				(path "/73501540-8972-4ee0-9a2f-f08b81d5ec44/e114e6ef-85f8-417d-99d4-779b726dcda7"
 					(reference "P1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Power:+5V")
-		(at 214.63 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e1f291e1-ae89-4b1c-b327-2b8ee09ca663")
-		(property "Reference" "#PWR4"
-			(at 214.63 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 214.112 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 214.63 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "64810185-e720-4788-acc9-7db01647efe7")
-		)
-		(instances
-			(project "synth"
-				(path "/73501540-8972-4ee0-9a2f-f08b81d5ec44/e114e6ef-85f8-417d-99d4-779b726dcda7"
-					(reference "#PWR4")
 					(unit 1)
 				)
 			)
@@ -4734,6 +4473,36 @@
 				)
 			)
 		)
+	)
+	(global_label "CUTOFF_HI"
+		(at 214.63 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4826e700-0c95-47e4-993e-ef3f85fe7a14")
+	)
+	(global_label "CUTOFF_LO"
+		(at 214.63 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51d9fb1f-b01f-423f-8f33-40a00d355587")
+	)
+	(global_label "CC13_NET"
+		(at 214.63 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "98a51a90-008a-44c8-b005-1160c51774dd")
 	)
 	(sheet_instances
 		(path "/"
