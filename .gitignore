@@ -13,3 +13,12 @@ sim/**/*.csv
 
 # --- Sauvegardes/backup KiCad (fichiers .bak, auto-générés) ---
 kicad/.history/
+kikit_deps/
+kikit_src/
+kikit_scratch/
+
+# --- Intermediates KiCad (régénérables) ---
+kicad/netlist.tmp.kicad_netlist
+kicad/pcbdata.json
+kicad/synth-drc.rpt
+out/
